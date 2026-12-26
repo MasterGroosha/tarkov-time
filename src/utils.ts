@@ -21,5 +21,5 @@ export function formatTimeUntil(ms: number) {
 }
 export function formatLocalTime(date: Date) {
     const hours = date.getHours();
-    return `${hours == 0 ? '12' : hours >= 12 ? hours - 12 : hours}:${date.getMinutes().toString().padStart(2, '0')}${hours < 12 ? 'a' : 'p'}m`;
+    return `${hours % 12 || 12}:${date.getMinutes().toString().padStart(2, '0')}${hours < 12 ? 'a' : 'p'}m`;
 }
