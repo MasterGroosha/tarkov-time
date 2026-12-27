@@ -1,13 +1,20 @@
 # Escape from Tarkov: Real time to Tarkov's ingame time
 
-## https://tarkov-time.adam.id.au/
+## https://mastergroosha.github.io/tarkov-time/
 
-Built with Preact + Tailwind, deployed on Cloudflare Pages.
+Shows the current and upcoming ingame times in Escape from Tarkov.
 
-Interested in using this in your own program with an _**API**?_ 😲 Try [/left](https://tarkov-time.adam.id.au/left), [/right](https://tarkov-time.adam.id.au/right), and [/api](https://tarkov-time.adam.id.au/api)! Incredible! You can also use [/api?type=plain](https://tarkov-time.adam.id.au/api?type=plain) to get the time in plaintext format.
+This is a fork of [adamburgess/tarkov-time](https://github.com/adamburgess/tarkov-time). The original site and desktop app were created by [Adam Burgess](https://github.com/adamburgess), all credit goes to him.
 
-Or, better yet, use the the 30 lines of logic at [src/time.ts](src/time.ts) instead :)
+Built with Preact + Tailwind, deployed on GitHub Pages.
+
+Want to use this in your own program? The time logic is about 30 lines in [src/time.ts](src/time.ts).
 
 ## Windows program
 
-Want a very minimal desktop application that shows the two times? You're in luck: head over to the [Releases](https://github.com/adamburgess/tarkov-time/releases) page to download a small rust program that does just that.
+There is also a very minimal desktop application that shows the two times, written in Rust. This fork has no prebuilt downloads, so build it yourself:
+
+```
+cd desktop-app
+cargo build --release
+```
